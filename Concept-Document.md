@@ -26,7 +26,7 @@ _Carefully plan and navigate your way through this minimalist puzzle game.  Donâ
 * Simple gameplay elements combining to form complex puzzles
 * A minimalist art style that reflects the gameplayâ€™s simplicity
 * Challenging level design for puzzle enthusiasts  
-![Sample Artstyle](https://i.ytimg.com/vi/ZmQXLtMNR4o/hqdefault.jpg)
+![Sample Artstyle](https://i.ytimg.com/vi/ZmQXLtMNR4o/hqdefault.jpg)  
 _An example of the minimalist art style_
 
 # 3. Platform Requirements
