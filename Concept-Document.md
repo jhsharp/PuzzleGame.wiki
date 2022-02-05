@@ -26,12 +26,16 @@ _Carefully plan and navigate your way through this minimalist puzzle game.  Donâ
 * Simple gameplay elements combining to form complex puzzles
 * A minimalist art style that reflects the gameplayâ€™s simplicity
 * Challenging level design for puzzle enthusiasts
+![Sample Artstyle](https://i.ytimg.com/vi/ZmQXLtMNR4o/hqdefault.jpg)
+_An example of the minimalist art style_
 
 # 3. Platform Requirements
 The game will be lightweight and should run on most modern computers.  No special controllers or peripherals are needed.
 
 # 4. Game Objectives
 The primary goal of each level is to navigate the player-controlled blocks to the goal area.  This often necessitates the collection of additional blocks that grant the player a wider range of movement options.  The player will also have to overcome obstacles like locked walls by collecting keys and touching them to the locks.
+![Sample Gameplay Style](https://play-lh.googleusercontent.com/X6_oTG4I5jMf6qWvlDBbP_h_iC_vpCRtekZ0cRmaVFUMprKioHuSfpH4LyKaha6T1Q)
+_Gameplay will take place on a grid like the one shown above_
 
 # 5. Game Premise
 Push and Pull is about a machine that can piece itself together to move around.  The machine must navigate through a factory and collect new pieces to find a path to escape.
