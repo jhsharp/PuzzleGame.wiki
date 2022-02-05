@@ -1,5 +1,5 @@
 # Contents
-1. Game Overview
+1. Game Overview  
      a. High Concept
 2. Game Features  
      a. Unique Selling Points
