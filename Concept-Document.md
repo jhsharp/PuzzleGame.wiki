@@ -1,4 +1,4 @@
-### Contents
+# Contents
 1. Game Overview
    1a. High Concept
 2. Game Features
@@ -9,7 +9,7 @@
    5a. Game Setting
    5b. Player's Role
 
-### 1. Game Overview
+# 1. Game Overview
 **Title:** Push and Pull
 **Platform:** PC
 **Genre:** Puzzle
@@ -21,11 +21,11 @@ Push and Pull is a block-based puzzle game where the player will have to piece t
 
 _Carefully plan and navigate your way through this minimalist puzzle game.  Don’t let your failures pull you down, push your way to victory!_
 
-### 2. Game Features
+# 2. Game Features
 ## 2a. Unique Selling Points
 * Simple gameplay elements combining to form complex puzzles
 * A minimalist art style that reflects the gameplay’s simplicity
 * Challenging level design for puzzle enthusiasts
 
-### 3. Platform Requirements
+# 3. Platform Requirements
 The game will be lightweight and should run on most modern computers.  No special controllers or peripherals are needed.
