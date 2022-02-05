@@ -1,5 +1,5 @@
 # Contents
-1. [Game Overview](https://github.com/jhsharp/PuzzleGame/wiki/Concept-Document#1)  
+1. Game Overview
      a. High Concept
 2. Game Features  
      a. Unique Selling Points
@@ -9,7 +9,7 @@
      a. Game Setting  
      b. Player's Role
 
-# 1. Game Overview [Heading IDs](#1)
+# 1. Game Overview
 * **Title:** Push and Pull
 * **Platform:** PC
 * **Genre:** Puzzle
