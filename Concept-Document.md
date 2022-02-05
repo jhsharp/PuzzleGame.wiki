@@ -1,12 +1,12 @@
 # Contents
-1. Game Overview
+1. Game Overview  
    a. High Concept
-2. Game Features
+2. Game Features  
    a. Unique Selling Points
 3. Platform Requirements
 4. Game Objectives
-5. Game Premise
-   a. Game Setting
+5. Game Premise  
+   a. Game Setting  
    b. Player's Role
 
 # 1. Game Overview
