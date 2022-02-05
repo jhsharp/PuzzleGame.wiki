@@ -1,13 +1,13 @@
 # Contents
 1. Game Overview
-   >1a. High Concept
+   a. High Concept
 2. Game Features
-   >2a. Unique Selling Points
+   a. Unique Selling Points
 3. Platform Requirements
 4. Game Objectives
 5. Game Premise
-   >5a. Game Setting
-   >5b. Player's Role
+   a. Game Setting
+   b. Player's Role
 
 # 1. Game Overview
 * **Title:** Push and Pull
