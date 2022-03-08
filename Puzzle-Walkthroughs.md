@@ -1,5 +1,3 @@
-# Puzzle Walkthroughs
-
 ## General Notation
 All blocks will be referred to in the form I Xy, where I is the instruction, X is the block type, and y is the direction the block is facing
 
